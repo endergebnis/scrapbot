@@ -1,0 +1,23 @@
+[package]
+name = "discord-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serenity = { version = "0.12", default-features = false, features = ["gateway", "http", "model", "client", "rustls_backend", "unstable_discord_api"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
+mimalloc = "0.1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"
+dotenvy = "0.15"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[profile.dev]
+opt-level = 1
