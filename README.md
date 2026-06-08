@@ -7,7 +7,7 @@ Scrapbot is a modular slash-command bot built in Rust. It's designed to be lean,
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USER/scrapbot.git
+git clone https://github.com/endergebnis/scrapbot.git
 cd scrapbot
 cp .env.example .env       # edit and paste your Discord token
 cargo run --release
@@ -72,3 +72,7 @@ Put them in `.env` or export them.
 ## License
 
 MIT — do whatever you want.
+
+---
+
+📖 **[Wiki →](wiki/Home.md)** — architecture deep dive, module guide, and performance details.
